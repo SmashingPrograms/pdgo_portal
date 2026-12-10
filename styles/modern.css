@@ -1,0 +1,33 @@
+:root {
+  --paper: #f5f6f8;
+  --panel: #fff;
+  --feature: #e4eaff;
+  --ink: #121926;
+  --muted: #414b5b;
+  --accent: #204dc8;
+  --line: #adb5c4;
+  --button-bg: #204dc8;
+  --button-ink: #fff;
+  --display: system-ui, sans-serif;
+  --body: system-ui, sans-serif;
+  --label: system-ui, sans-serif;
+  --heading-weight: 700;
+  --heading-spacing: -.075em;
+  --mat: .45rem;
+}
+.hero h1 { font-size: clamp(2.9rem, 7vw, 6rem); }
+.hero h1 em { font-style: normal; }
+.press-mark { background: var(--accent); color: #fff; justify-items: start; padding: 1.5rem; }
+.press-mark::after {
+  content: "";
+  width: 65%;
+  aspect-ratio: 1;
+  position: absolute;
+  right: -15%;
+  bottom: -28%;
+  background: #fff3;
+  border-radius: 50%;
+  z-index: -1;
+}
+.press-initial { font-weight: 750; }
+.press-caption { padding: 0; text-align: start; }

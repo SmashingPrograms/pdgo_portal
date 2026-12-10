@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="PDGo is an independent software initiative devoted to public-domain materials.">
+  <title>PDGo | Public-domain software</title>
+  <link rel="stylesheet" href="/styles/base.css">
+  <link rel="stylesheet" href="/styles/journal.css" id="theme-stylesheet">
+  <script src="/theme.js"></script>
+  <script defer src="/vendor/htmx-2.0.11.min.js"></script>
+</head>
+<body hx-boost="true" hx-target="#page-content" hx-select="#page-content" hx-swap="outerHTML">
+  <div id="page-content" hx-history-elt>
+    <a class="skip-link" href="#main" hx-boost="false">Skip to content</a>
+    <header class="site-header wrap">
+      <a class="wordmark" href="/" aria-label="PDGo home">PDGo<span>.</span></a>
+      <nav aria-label="Main">
+        <a href="/about">About</a>
+      </nav>
+    </header>
+    <main class="wrap" id="main" tabindex="-1">
+      <section class="hero" aria-labelledby="intro">
+        <div class="hero-copy">
+          <p class="eyebrow">An independent software initiative</p>
+          <h1 id="intro">New life for the <em>public domain.</em></h1>
+          <p class="lede">PDGo builds software with a cultural purpose: to preserve public-domain materials, make them easier to access, and open them up for creative use.</p>
+          <a class="button" href="#projects">Explore the projects</a>
+        </div>
+        <div class="press-mark" aria-hidden="true">
+          <span class="press-initial">P</span>
+          <span class="press-caption">Public Domain</span>
+        </div>
+      </section>
+      <section class="project-section" id="projects" aria-labelledby="project-heading">
+        <h2 class="section-heading" id="project-heading">Selected software projects</h2>
+        <ul class="project-grid">
+          <li class="project-card featured">
+            <h3><a href="/queue">The Queue</a></h3>
+            <p>A project for organizing public-domain work.</p>
+          </li>
+          <li class="project-card">
+            <h3><a href="/book-look">Book-Look</a></h3>
+            <p>A project centered on exploring books in the public domain.</p>
+          </li>
+          <li class="project-card">
+            <h3><a href="/transcribing-tool">Transcribing Tool</a></h3>
+            <p>A project focused on making historical materials available as text.</p>
+          </li>
+        </ul>
+      </section>
+    </main>
+  </div>
+  <footer class="site-footer wrap">
+    <a class="footer-brand" href="/">PDGo</a>
+    <div id="theme-control" hidden>
+      <label for="theme">Preview theme</label>
+      <select id="theme">
+        <option value="journal">Literary journal</option>
+        <option value="deco">Art Deco cinema</option>
+        <option value="archive">Archival catalogue</option>
+        <option value="modern">Modern institution</option>
+      </select>
+    </div>
+  </footer>
+</body>
+</html>

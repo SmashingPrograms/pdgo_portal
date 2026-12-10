@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="A project for organizing public-domain work.">
+  <title>The Queue | PDGo</title>
+  <link rel="stylesheet" href="/styles/base.css">
+  <link rel="stylesheet" href="/styles/journal.css" id="theme-stylesheet">
+  <script src="/theme.js"></script>
+  <script defer src="/vendor/htmx-2.0.11.min.js"></script>
+</head>
+<body hx-boost="true" hx-target="#page-content" hx-select="#page-content" hx-swap="outerHTML">
+  <div id="page-content" hx-history-elt>
+    <a class="skip-link" href="#main" hx-boost="false">Skip to content</a>
+    <header class="site-header wrap">
+      <a class="wordmark" href="/" aria-label="PDGo home">PDGo<span>.</span></a>
+      <nav aria-label="Main">
+        <a href="/about">About</a>
+      </nav>
+    </header>
+    <main class="wrap" id="main" tabindex="-1">
+      <section class="interior project-detail" aria-labelledby="project-title">
+        <a class="eyebrow" href="/#projects" hx-boost="false">Selected software projects</a>
+        <h1 id="project-title">The Queue</h1>
+        <p class="lede">A project for organizing public-domain work.</p>
+      </section>
+    </main>
+  </div>
+  <footer class="site-footer wrap">
+    <a class="footer-brand" href="/">PDGo</a>
+    <div id="theme-control" hidden>
+      <label for="theme">Preview theme</label>
+      <select id="theme">
+        <option value="journal">Literary journal</option>
+        <option value="deco">Art Deco cinema</option>
+        <option value="archive">Archival catalogue</option>
+        <option value="modern">Modern institution</option>
+      </select>
+    </div>
+  </footer>
+</body>
+</html>

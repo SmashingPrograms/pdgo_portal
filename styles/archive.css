@@ -1,0 +1,36 @@
+:root {
+  --paper: #eeede2;
+  --panel: #f9f8ee;
+  --feature: #e1e9dc;
+  --ink: #252d29;
+  --muted: #49544d;
+  --accent: #315d4b;
+  --line: #9ca597;
+  --button-bg: #315d4b;
+  --button-ink: #fff;
+  --display: "Palatino Linotype", "Book Antiqua", Palatino, Georgia, serif;
+  --body: Georgia, serif;
+  --label: "Courier New", monospace;
+  --mat: 1rem;
+}
+.hero { border-inline-start: 1px solid var(--line); padding-inline-start: clamp(1rem, 3vw, 2rem); }
+.hero h1 { font-size: clamp(2.75rem, 6.75vw, 5.4rem); }
+.press-mark {
+  border: 1px solid var(--line);
+  border-radius: .55rem .55rem 0 0;
+  background: repeating-linear-gradient(to bottom, transparent 0 1.75rem, #315d4b35 1.75rem calc(1.75rem + 1px)), var(--panel);
+  color: var(--accent);
+  box-shadow: .3rem .3rem 0 #d1d8ca, .6rem .6rem 0 #bfc7b9;
+}
+.press-caption {
+  background: var(--panel);
+  border: 1px solid var(--line);
+  padding: .3rem .65rem;
+}
+.project-grid { grid-template-columns: 1fr; gap: 0; }
+.project-card { min-height: unset; display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.6fr); gap: .45rem 1rem; align-items: baseline; }
+.project-card h3 { margin: 0; }
+.project-card + .project-card { border-top: 0; }
+@media (max-width: 38rem) {
+  .project-card { grid-template-columns: 1fr; }
+}

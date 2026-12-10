@@ -1,0 +1,36 @@
+:root {
+  --scheme: dark;
+  --paper: #181817;
+  --panel: #22221f;
+  --feature: #2a2822;
+  --ink: #f6edd9;
+  --muted: #d7cbb2;
+  --accent: #e5c27d;
+  --line: #8e7852;
+  --button-bg: #e5c27d;
+  --button-ink: #181817;
+  --display: "Didot", "Bodoni MT", Georgia, serif;
+  --body: "Trebuchet MS", sans-serif;
+  --label: "Trebuchet MS", sans-serif;
+  --heading-spacing: -.025em;
+  --header-rule: 4px double var(--line);
+  --frame: 5px double var(--accent);
+}
+.hero h1 em { font-style: normal; }
+.press-mark {
+  color: var(--accent);
+  background: repeating-conic-gradient(from 8deg at 50% 54%, #302a20 0 7deg, #201d18 7deg 14deg);
+  border: 6px double var(--accent);
+}
+.press-mark::before {
+  content: "";
+  position: absolute;
+  width: 57%;
+  aspect-ratio: 1;
+  border: 4px double var(--accent);
+  background: #181817;
+  transform: rotate(45deg);
+  z-index: -1;
+}
+.press-caption { background: var(--paper); }
+.project-card { border-inline: 3px double var(--line); }
